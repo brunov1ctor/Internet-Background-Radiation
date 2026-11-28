@@ -1,0 +1,13 @@
+# Dataset (PCAPs e CSVs extraídos) fica fora do repositório
+dados/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
